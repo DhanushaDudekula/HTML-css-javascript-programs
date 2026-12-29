@@ -1,0 +1,23 @@
+body {
+    background-color: beige;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: brown;
+}
+
+.menu {
+    background-color: white;
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid brown;
+    border-radius: 10px;
+}
+
+p {
+    background-color: lightyellow;
+    padding: 10px;
+}
